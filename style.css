@@ -1,0 +1,39 @@
+                            
+                                body {
+    margin: 0;
+    padding: 0;
+    /* MODIFICAR: Color de fondo principal (se recomienda oscuro) */
+    background-color: #c72323;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+canvas {
+    display: block;
+    /* MODIFICAR: Color de fondo del canvas (debe coincidir con el body) */
+    background-color: #d41010;
+}
+
+#romanticText {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* MODIFICAR: Color de la fuente del mensaje */
+    color: rgb(203, 207, 189);
+    /* MODIFICAR: Familia de fuentes para el mensaje */
+    font-family: 'cursive', 'Brush Script MT', sans-serif;
+
+    font-size: clamp(1.5rem, 6vw, 3.5rem);
+    text-align: center;
+    opacity: 0;
+    /* MODIFICAR: Duración de la transición de opacidad (aparición/desaparición del texto) */
+    transition: opacity 1.5s ease-in-out;
+    pointer-events: none;
+    /* MODIFICAR: Color y extensión del brillo del texto */
+    text-shadow: 0 0 10px #dd2514, 0 0 20px #b42316;
+    width: 80%;
+}
